@@ -105,6 +105,26 @@
       </p>
     </div>
 
+
+    <div class="card">
+      <p class="subtle" style="margin:0 0 10px 0;">Acciones rápidas</p>
+      <div class="card__actions">
+        <a href="<?php echo e(route('periodos.index')); ?>" class="btn btn--primary">➕ Crear período</a>
+        <a href="<?php echo e(route('periodos.index')); ?>" class="btn btn--tonal">📋 Ver/editar períodos</a>
+        <a href="<?php echo e($cargaCreate); ?>" class="btn btn--outline">➕ Asignar carga (CU8)</a>
+
+        
+        <a href="<?php echo e(route('coordinador.asistencia.qr.selector')); ?>" class="btn btn--outline">
+          📷 Generar códigos QR
+        </a>
+      </div>
+      <p class="subtle" style="margin:10px 0 0 0">
+        También puedes revisar <a class="pill" href="<?php echo e($confIndex); ?>">⚠️ Conflictos</a> y
+        <a class="pill" href="<?php echo e($cargaIndex); ?>">📚 Cargas</a>.
+      </p>
+    </div>
+
+
     
     <div class="card">
       <h3 style="margin:0 0 8px 0;">Último período</h3>
